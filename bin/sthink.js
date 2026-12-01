@@ -357,8 +357,14 @@ function cmdThink(o, file) {
   const result = processThought(state, input, o);
   saveState(file, state);
   console.log(JSON.stringify(result, null, 2));
-  if (result.nextThoughtNeeded && !o.quiet) {
-    console.error('→ more thinking needed: run sthink again with the next step.');
+  if (!o.quiet) {
+    if (result.nextThoughtNeeded) {
+      console.error(
+        '---\nPROTOCOL: one sthink call = one thought. Reason in your own context next,\nthen make exactly ONE more sthink call. Never chain calls with && or ;.\n---'
+      );
+    } else {
+      console.error('---\nSession complete. No further thoughts needed.\n---');
+    }
   }
 }
 
