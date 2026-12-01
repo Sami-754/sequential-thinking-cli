@@ -1,0 +1,26 @@
+{
+  "name": "sequential-thinking-cli",
+  "version": "1.0.0",
+  "description": "CLI version of the Sequential Thinking MCP server — structured step-by-step reasoning any AI (or human) can use via shell",
+  "license": "MIT",
+  "author": "",
+  "homepage": "",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "sthink": "./bin/sthink.js",
+    "sequential-thinking": "./bin/sthink.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "scripts": {
+    "test": "node bin/sthink.js --help > /dev/null && echo OK"
+  }
+}
