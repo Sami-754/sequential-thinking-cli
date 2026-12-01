@@ -1,6 +1,11 @@
 MIT License
 
-Copyright (c) 2026
+Copyright (c) 2026 [COPYRIGHT HOLDER — TO BE FILLED IN BY REPO OWNER]
+
+Portions ported from @modelcontextprotocol/server-sequential-thinking
+(https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking),
+Copyright (c) 2024 Anthropic, PBC, MIT licensed (see THIRD-PARTY-NOTICES.md or
+https://github.com/modelcontextprotocol/servers/blob/main/LICENSE).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

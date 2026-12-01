@@ -21,6 +21,6 @@
     "bin"
   ],
   "scripts": {
-    "test": "node bin/sthink.js --help > /dev/null && echo OK"
+    "test": "node --test \"test/*.test.js\""
   }
 }
